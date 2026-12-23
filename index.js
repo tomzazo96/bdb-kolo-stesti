@@ -326,5 +326,7 @@ client.on("interactionCreate", async interaction => {
     }
   }
 });
-
+console.log("TOKEN EXISTS:", !!process.env.DISCORD_TOKEN);
+console.log("TOKEN LENGTH:", process.env.DISCORD_TOKEN?.length);
+console.log("CLIENT_ID EXISTS:", !!process.env.CLIENT_ID);
 client.login(process.env.DISCORD_TOKEN);
